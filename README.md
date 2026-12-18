@@ -6,6 +6,8 @@ HOPWAVE is a self-contained browser arcade game. You hop across a neon pyramid a
 
 Open `index.html` in a modern browser. No build step or network connection is necessary.
 
+Or play it [here](https://etnt.github.io/hopwave/)
+
 For a local web server, run this command in the project directory:
 
 ```sh
